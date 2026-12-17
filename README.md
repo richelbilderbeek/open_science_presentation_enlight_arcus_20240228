@@ -1,5 +1,7 @@
 # open_science_presentation_enlight_20240228
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/open_science_presentation_enlight_arcus_20240228/).
+
 My Open Science presentation of 2024-02-28
 
  * Formal event title: second ENLIGHT RISE and Arqus Alliance Open Science Ambassador Webinar on 28 February 2024 
